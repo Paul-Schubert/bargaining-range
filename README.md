@@ -2,7 +2,7 @@
 
 An interactive explainer of James D. Fearon's bargaining model of war ("Rationalist Explanations for War," *International Organization* 49:3, 1995). If war is always costly, why does bargaining ever fail? Move the sliders to see how each of Fearon's mechanisms can close a peace that should have been available.
 
-**Try it:** _(add the GitHub Pages link here once Pages is turned on)_
+**Try it:** https://paul-schubert.github.io/bargaining-range/
 
 ## What it walks through
 
